@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "WomenSafe",
+    "slug": "WomenSafetyApp54",
+    "scheme": "womensafe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D0D1A"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "WomenSafe needs your location to send it to emergency contacts during SOS.",
+        "NSLocationAlwaysUsageDescription": "WomenSafe needs your location to send it to emergency contacts during SOS, even in the background.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "WomenSafe needs your location to send it to emergency contacts during SOS.",
+        "NSLocationUsageDescription": "WomenSafe needs your location to send it to emergency contacts during SOS.",
+        "NSMotionUsageDescription": "WomenSafe uses motion sensors to detect a shake gesture for SOS."
+      },
+      "bundleIdentifier": "com.prana.womensafe",
+      "config": {
+        "googleMapsApiKey": "PLACEHOLDER_KEY"
+      }
+    },
+    "android": {
+      "package": "com.prana.womensafe",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0D0D1A"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "PLACEHOLDER_KEY"
+        }
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "WAKE_LOCK",
+        "SEND_SMS",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow WomenSafe to use your location always.",
+          "locationWhenInUsePermission": "WomenSafe needs your location to send it to emergency contacts during SOS."
+        }
+      ],
+      "expo-router",
+      "expo-task-manager",
+      "expo-notifications"
+    ]
+  }
+}

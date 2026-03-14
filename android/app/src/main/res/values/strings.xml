@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WomenSafe</string>
+    <string name="default_notification_channel_id">womensafe_default</string>
+    <string name="default_notification_channel_name">WomenSafe Notifications</string>
+    <string name="default_notification_channel_description">General notifications for WomenSafe app</string>
+    <string name="sos_notification_channel_id">womensafe_sos</string>
+    <string name="sos_notification_channel_name">SOS Alerts</string>
+    <string name="sos_notification_channel_description">Critical SOS emergency notifications</string>
+    <string name="background_notification_channel_id">womensafe_background</string>
+    <string name="background_notification_channel_name">Background Protection</string>
+    <string name="background_notification_channel_description">Background monitoring notifications</string>
+</resources>
